@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wedding_invitation/widgets/rsvp_section.dart';
+import 'package:engagement_invitation/widgets/rsvp_section.dart';
 import '../data/wedding_data.dart';
 import '../l10n/l10n.dart';
 import '../theme.dart';

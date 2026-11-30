@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:wedding_invitation/data/wedding_data.dart';
-import 'package:wedding_invitation/l10n/l10n.dart';
-import 'package:wedding_invitation/theme.dart';
-import 'package:wedding_invitation/data/common.dart';
+import 'package:engagement_invitation/data/wedding_data.dart';
+import 'package:engagement_invitation/l10n/l10n.dart';
+import 'package:engagement_invitation/theme.dart';
+import 'package:engagement_invitation/data/common.dart';
 
 class LocationSection extends StatelessWidget {
   const LocationSection({super.key});
@@ -40,7 +40,6 @@ class LocationSection extends StatelessWidget {
             const SizedBox(height: 8),
             Text(
               '${WeddingData.locationCity(context)}\n'
-                      '${WeddingData.locationCountry(context)}'
                   .toUpperCase(),
               textAlign: TextAlign.center,
               style: AppText.label(
@@ -51,7 +50,6 @@ class LocationSection extends StatelessWidget {
               ).copyWith(height: 2),
             ),
             const SizedBox(height: 32),
-            // Live, interactive Google Map.
             _MapCard(onTap: _openMaps),
             const SizedBox(height: 32),
             PillButton(

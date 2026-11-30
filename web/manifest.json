@@ -1,6 +1,6 @@
 {
-    "name": "wedding_invitation",
-    "short_name": "wedding_invitation",
+    "name": "engagement_invitation",
+    "short_name": "engagement_invitation",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

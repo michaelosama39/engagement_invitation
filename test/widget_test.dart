@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:wedding_invitation/data/wedding_data.dart';
-import 'package:wedding_invitation/main.dart';
+import 'package:engagement_invitation/data/wedding_data.dart';
+import 'package:engagement_invitation/main.dart';
 
 void main() {
   setUp(() => GoogleFonts.config.allowRuntimeFetching = false);

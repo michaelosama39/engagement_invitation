@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:wedding_invitation/screens/envelope_screen.dart';
-import 'package:wedding_invitation/screens/invitation_page.dart';
-import 'package:wedding_invitation/theme.dart';
+import 'package:engagement_invitation/screens/envelope_screen.dart';
+import 'package:engagement_invitation/screens/invitation_page.dart';
+import 'package:engagement_invitation/theme.dart';
 
 /// Renders each screen at common device sizes and fails on any overflow.
 void main() {

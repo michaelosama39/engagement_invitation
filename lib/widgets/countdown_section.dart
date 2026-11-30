@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:wedding_invitation/data/wedding_data.dart';
-import 'package:wedding_invitation/l10n/l10n.dart';
-import 'package:wedding_invitation/theme.dart';
-import 'package:wedding_invitation/data/common.dart';
+import 'package:engagement_invitation/data/wedding_data.dart';
+import 'package:engagement_invitation/l10n/l10n.dart';
+import 'package:engagement_invitation/theme.dart';
+import 'package:engagement_invitation/data/common.dart';
 
 class CountdownSection extends StatefulWidget {
   const CountdownSection({super.key});

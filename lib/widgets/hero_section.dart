@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:wedding_invitation/data/wedding_data.dart';
-import 'package:wedding_invitation/l10n/l10n.dart';
-import 'package:wedding_invitation/theme.dart';
-import 'package:wedding_invitation/data/common.dart';
+import 'package:engagement_invitation/data/wedding_data.dart';
+import 'package:engagement_invitation/l10n/l10n.dart';
+import 'package:engagement_invitation/theme.dart';
+import 'package:engagement_invitation/data/common.dart';
 
 class HeroSection extends StatefulWidget {
   final VoidCallback onRsvp;
@@ -50,7 +50,7 @@ class _HeroSectionState extends State<HeroSection>
               scale: bgZoom,
               child: AssetOr(
                 WeddingAssets.hero,
-                fit: BoxFit.cover,
+                fit: BoxFit.contain,
                 fallback: AnimatedBuilder(
                   animation: _c,
                   builder: (_, _) => CustomPaint(
