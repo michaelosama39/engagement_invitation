@@ -12,7 +12,7 @@ class WeddingData {
   static final weddingDate = DateTime(2027, 1, 31, 18, 0);
   static const dateLabel = Tr(
     'Thursday, 31 January 2027\n6:00 PM',
-    'الخميس، 31 يناير 2027\n6:00 مساءً',
+    'الاحد، 31 يناير 2027\n6:00 مساءً',
   );
 
   static const heroIntro = Tr('Together with their families', 'مع عائلتيهما');
@@ -37,7 +37,7 @@ class WeddingData {
   static const schedule = <ScheduleItem>[
     ScheduleItem(
       Tr('06:00 PM', '6:00 مساءً'),
-      Tr('Thursday, 31 January 2027', 'الخميس، 31 يناير 2027'),
+      Tr('Sunday, 31 January 2027', 'الاحد، 31 يناير 2027'),
       Icons.local_bar_outlined,
     ),
   ];
