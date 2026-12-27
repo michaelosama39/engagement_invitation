@@ -11,7 +11,7 @@ class WeddingData {
 
   static final weddingDate = DateTime(2027, 1, 31, 18, 0);
   static const dateLabel = Tr(
-    'Thursday, 31 January 2027\n6:00 PM',
+    'Sunday, 31 January 2027\n6:00 PM',
     'الاحد، 31 يناير 2027\n6:00 مساءً',
   );
 
